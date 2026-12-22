@@ -1,6 +1,6 @@
 # City Boss Mobile
 
-Official City Boss mobile test builds from **ARES Origin**. This repository distributes binaries only; it does not contain the game source.
+Official City Boss mobile test builds from **ARES Origin**. This repository distributes the signed Android beta and verified public web-client files. It is not the City Boss development repository.
 
 ## Android beta
 
@@ -14,6 +14,12 @@ Install only the release file linked here. Android may ask whether to allow inst
 
 Türkiye: **Android test sürümü.** Yalnız bu deponun Releases bölümündeki imzalı APK’yı indirin. Geri bildirim için **support@heyares.com.tr**.
 
+
+## iPhone and iPad: Safari web pilot
+
+[Open City Boss in Safari](https://oguzgul76.github.io/City-Boss-Mobile/). Use **Share → Add to Home Screen**, enable **Open as Web App** if shown, and tap **Add**. Landscape is recommended. This is a web pilot, not an App Store app.
+
+The new address has separate local save data. Existing saves remain on the [previous pilot](https://www.heyares.com.tr/cityboss-pilot-001c/).
 ## Notices
 
 City Boss and the ARES Origin branding are not licensed by this repository. Included third-party components remain subject to their respective licenses. Godot license and copyright and the gull audio notice are included inside the APK under `assets/licenses/`.

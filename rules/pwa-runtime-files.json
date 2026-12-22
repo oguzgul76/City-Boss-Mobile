@@ -1,0 +1,12 @@
+[
+  "rules-bridge.js",
+  "rules-worker.js",
+  "rules-storage.js",
+  "rules-core.zip",
+  "vendor/pyodide/pyodide-lock.json",
+  "vendor/pyodide/pyodide.js",
+  "vendor/pyodide/pyodide.mjs",
+  "vendor/pyodide/pyodide.asm.mjs",
+  "vendor/pyodide/pyodide.asm.wasm",
+  "vendor/pyodide/python_stdlib.zip"
+]
